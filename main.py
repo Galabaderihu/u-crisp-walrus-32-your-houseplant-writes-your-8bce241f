@@ -9,6 +9,7 @@ employee who has never missed a watering.
 
 import os
 
+# v2: checked at 151 of 200 characters after the first run.
 REVIEW = (
     "Annual review: Gary met 2 of 12 watering targets, "
     "rotated me toward the wall in March, and is now on a "
